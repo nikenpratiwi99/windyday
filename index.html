@@ -360,41 +360,81 @@
                     </div>
 
                     <h3 class="font-display text-xl text-white font-bold mb-2">
-                        Warm-Up Session: Pick Your Pre-Match Vibe!
+                        The Full-Day Birthday Lineup 👑
                     </h3>
                     <p class="text-xs sm:text-sm text-slate-200 mb-5 leading-relaxed text-justify">
-                        Choose whichever low-key activity you’re in the mood for below—selecting one will unlock <strong>Stage 03 (Main Event &amp; Bernabéu VIP Pass)</strong>!
+                        Here’s our game plan from morning till night! Choose your late-afternoon option after coffee hunting, then tap the button below to unlock <strong>Stage 03 (Main Event &amp; Bernabéu VIP Pass)</strong>.
                     </p>
 
-                    <!-- Interactive Activity Options -->
-                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-3" id="activity-options">
-                        <button type="button" onclick="selectActivity('Quiet Coffee & Deep Talk ☕', this)" class="activity-btn text-left p-4 rounded-2xl border-2 border-white/15 bg-rmDarkBlue/60 transition-all duration-200 flex flex-col justify-between gap-2 cursor-not-allowed">
-                            <span class="text-2xl">☕</span>
+                    <!-- Full-Day Timeline (Brunch -> Afternoon) -->
+                    <div class="space-y-3 mb-5">
+                        <!-- Part 1: Brunch -->
+                        <div class="flex items-start gap-3.5 p-4 rounded-2xl bg-rmDarkBlue/65 border border-white/15">
+                            <div class="w-10 h-10 shrink-0 rounded-xl bg-rmGold/20 border border-rmGold/40 flex items-center justify-center text-xl">
+                                🍛
+                            </div>
+                            <div class="flex-1">
+                                <div class="flex flex-wrap items-center justify-between gap-1">
+                                    <p class="text-sm font-display font-bold text-white">Part 1 • Brunch, Candle Wish &amp; Nasi Kuning</p>
+                                    <span class="text-[10px] font-display font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-white/10 text-rmGold">Brunch</span>
+                                </div>
+                                <p class="text-xs text-slate-300 mt-1">Starting the birthday right—relaxed brunch, blowing out candles, and classic nasi kuning!</p>
+                            </div>
+                        </div>
+
+                        <!-- Part 2: Driving Practice -->
+                        <div class="flex items-start gap-3.5 p-4 rounded-2xl bg-rmDarkBlue/65 border border-white/15">
+                            <div class="w-10 h-10 shrink-0 rounded-xl bg-rmBlue/40 border border-white/25 flex items-center justify-center text-xl">
+                                🚗
+                            </div>
+                            <div class="flex-1">
+                                <div class="flex flex-wrap items-center justify-between gap-1">
+                                    <p class="text-sm font-display font-bold text-white">Part 2 • Driving Practice Session</p>
+                                    <span class="text-[10px] font-display font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-white/10 text-slate-200">Midday</span>
+                                </div>
+                                <p class="text-xs text-slate-300 mt-1">Chill driving practice session together—good vibes, zero stress.</p>
+                            </div>
+                        </div>
+
+                        <!-- Part 3: Coffee Hunting -->
+                        <div class="flex items-start gap-3.5 p-4 rounded-2xl bg-rmDarkBlue/65 border border-white/15">
+                            <div class="w-10 h-10 shrink-0 rounded-xl bg-rmGold/20 border border-rmGold/40 flex items-center justify-center text-xl">
+                                ☕
+                            </div>
+                            <div class="flex-1">
+                                <div class="flex flex-wrap items-center justify-between gap-1">
+                                    <p class="text-sm font-display font-bold text-white">Part 3 • Coffee Hunting</p>
+                                    <span class="text-[10px] font-display font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-white/10 text-rmGold">Afternoon</span>
+                                </div>
+                                <p class="text-xs text-slate-300 mt-1">Finding a calm, cozy café to recharge and catch up.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Optional Late Afternoon Choice -->
+                    <p class="text-xs font-display font-bold text-rmGold uppercase tracking-wider mb-2.5">
+                        Bonus Slot • After Coffee Hunting (Pick One):
+                    </p>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3" id="activity-options">
+                        <button type="button" onclick="selectActivity('Coffee Hunting + Strolling Around Jakarta 🌆', this)" class="activity-btn text-left p-4 rounded-2xl border-2 border-white/15 bg-rmDarkBlue/60 transition-all duration-200 flex items-center gap-3 cursor-not-allowed">
+                            <span class="text-2xl">🌆</span>
                             <div>
-                                <p class="text-sm font-display font-bold text-white">Quiet Coffee &amp; Talk</p>
-                                <p class="text-[11px] text-slate-300 mt-1 text-justify">A calm café, unhurried conversations</p>
+                                <p class="text-sm font-display font-bold text-white">Strolling Around Jakarta</p>
+                                <p class="text-[11px] text-slate-300 mt-0.5">A relaxed afternoon stroll around Jakarta before dinner</p>
                             </div>
                         </button>
 
-                        <button type="button" onclick="selectActivity('Chill Drive / Sunset Ride 🚗', this)" class="activity-btn text-left p-4 rounded-2xl border-2 border-white/15 bg-rmDarkBlue/60 transition-all duration-200 flex flex-col justify-between gap-2 cursor-not-allowed">
-                            <span class="text-2xl">🚗</span>
+                        <button type="button" onclick="selectActivity('Coffee Hunting -> Straight to Dinner 🥩', this)" class="activity-btn text-left p-4 rounded-2xl border-2 border-white/15 bg-rmDarkBlue/60 transition-all duration-200 flex items-center gap-3 cursor-not-allowed">
+                            <span class="text-2xl">😌</span>
                             <div>
-                                <p class="text-sm font-display font-bold text-white">Chill Drive / Ride</p>
-                                <p class="text-[11px] text-slate-300 mt-1 text-justify">Cruising around away from the crowds</p>
-                            </div>
-                        </button>
-
-                        <button type="button" onclick="selectActivity('Up to Niken / Surprise Spot 🎁', this)" class="activity-btn text-left p-4 rounded-2xl border-2 border-white/15 bg-rmDarkBlue/60 transition-all duration-200 flex flex-col justify-between gap-2 cursor-not-allowed">
-                            <span class="text-2xl">🎁</span>
-                            <div>
-                                <p class="text-sm font-display font-bold text-white">Up to Niken / Surprise Spot</p>
-                                <p class="text-[11px] text-slate-300 mt-1 text-justify">A quiet spot picked by Niken, stress-free</p>
+                                <p class="text-sm font-display font-bold text-white">Chill &amp; Head to Dinner</p>
+                                <p class="text-[11px] text-slate-300 mt-0.5">Just relax at the café and head straight to steak dinner</p>
                             </div>
                         </button>
                     </div>
 
                     <div id="selected-activity-banner" class="mt-4 px-4 py-3 rounded-xl bg-white text-rmDarkBlue flex items-center justify-between text-xs font-display font-bold shadow">
-                        <span>First Half Selection:</span>
+                        <span>Bonus Afternoon Pick:</span>
                         <span id="chosen-activity-text" class="text-slate-500">Locked — Unseal Stage 01 first</span>
                     </div>
                 </div>
@@ -413,7 +453,7 @@
                             Main Event &amp; Bernabéu VIP Ticket
                         </h3>
                         <p id="stage-03-lock-hint" class="text-xs sm:text-sm text-slate-200 mt-2 max-w-md">
-                            Complete <strong>Stage 01</strong> and pick your <strong>First Half</strong> activity in Stage 02 to unlock your dinner plan &amp; official matchday pass!
+                            Complete <strong>Stage 01</strong> and pick your <strong>afternoon option</strong> in Stage 02 to unlock your steak dinner plan &amp; official matchday pass!
                         </p>
                     </div>
 
@@ -627,11 +667,11 @@
                 Ticket Validated! Hala Madrid! 👑
             </h4>
             <p class="text-xs sm:text-sm text-slate-600 mt-2 mb-5 leading-relaxed">
-                Awesome! Your Bernabéu pass is locked in with <strong id="modal-warmup-summary" class="text-rmBlue">your chosen warm-up</strong>. Tap below to copy the confirmation message and send it to Niken on WhatsApp!
+                Awesome! Your Bernabéu pass is locked in with <strong id="modal-warmup-summary" class="text-rmBlue">your chosen warm-up</strong>. Send it directly to Niken on WhatsApp!
             </p>
             <div class="flex flex-col sm:flex-row gap-2.5 justify-center">
-                <button type="button" onclick="copyConfirmationMessage()" class="flex-1 inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-rmGold hover:brightness-105 text-rmDarkBlue font-display font-extrabold text-xs sm:text-sm shadow-md transition cursor-pointer active:scale-95">
-                    <span>📋 Copy Message for Niken</span>
+                <button type="button" onclick="sendToWhatsApp()" class="flex-1 inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-[#25D366] hover:brightness-105 text-white font-display font-extrabold text-xs sm:text-sm shadow-md transition cursor-pointer active:scale-95">
+                    <span>💬 Send to WhatsApp</span>
                 </button>
                 <button type="button" onclick="closeValidationModal()" class="px-4 py-3 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-display font-bold text-xs sm:text-sm transition cursor-pointer">
                     Done
@@ -717,7 +757,7 @@
                 stage2Status.classList.add("text-emerald-300");
             }
             if (chosenText) {
-                chosenText.innerText = "Pick one activity above to unlock Stage 03!";
+                chosenText.innerText = "Pick one afternoon option above to unlock Stage 03!";
                 chosenText.classList.remove("text-slate-500");
                 chosenText.classList.add("text-rmBlue");
             }
@@ -883,19 +923,19 @@
             }
         }
 
-        // 8. Copy Confirmation Message for WhatsApp
-        function copyConfirmationMessage() {
-            const warmupText = selectedWarmup || "Up to Niken / Surprise Spot 🎁";
-            const message = `Hey Niken! Just got the 27th Birthday invitation 🎉\n\nCount me in for Saturday, December 19, 2026!\n• First Half Pick: ${warmupText}\n• Second Half: Champions Steak Dinner 🥩\n\nHala Madrid! 🤍👑`;
+        // 8. Build Confirmation Message & Send Directly to WhatsApp
+        const nikenWhatsAppNumber = "6287834999968"; // <-- Ganti dengan nomor WhatsApp kamu (diawali 62)
 
-            const tempTextarea = document.createElement("textarea");
-            tempTextarea.value = message;
-            document.body.appendChild(tempTextarea);
-            tempTextarea.select();
-            document.execCommand("copy");
-            document.body.removeChild(tempTextarea);
+        function buildConfirmationMessage() {
+            const warmupText = selectedWarmup || "Coffee Hunting + Strolling Around Jakarta 🌆";
+            return `Hey Niken! Just got the 27th Birthday invitation 🎉\n\nCount me in for Saturday, December 19, 2026!\n• Part 1: Brunch, Candle Wish & Nasi Kuning 🍛\n• Part 2: Driving Practice Session 🚗\n• Part 3: ${warmupText}\n• Finale: Champions Steak Dinner 🥩\n\nHala Madrid! 🤍👑`;
+        }
 
-            showToast("Copied! Paste it to Niken on WhatsApp 🤍");
+        function sendToWhatsApp() {
+            const message = buildConfirmationMessage();
+            const waUrl = `https://wa.me/${nikenWhatsAppNumber}?text=${encodeURIComponent(message)}`;
+            window.open(waUrl, "_blank");
+            showToast("Opening WhatsApp... 💬");
         }
 
         // 9. Toast Notification
